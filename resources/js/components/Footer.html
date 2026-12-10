@@ -2,7 +2,8 @@
   class="border-t border-slate-200/80 bg-white py-8 text-sm text-slate-600 dark:border-slate-800 dark:bg-slate-950 dark:text-slate-400"
 >
   <div
-    class="mx-auto flex max-w-6xl flex-col items-center justify-between gap-4 px-5 sm:flex-row"
+    data-reveal
+    class="mx-auto flex max-w-6xl translate-y-4 flex-col items-center justify-between gap-4 px-5 opacity-0 transition-all duration-500 ease-out sm:flex-row"
   >
     <p class="text-center sm:text-left">
       &copy; <span id="year"></span> Joshua Payumo. Built with HTML &amp;
@@ -13,9 +14,11 @@
       <a
         href="#home"
         aria-label="Back to top"
-        class="inline-flex items-center gap-1.5 font-medium text-slate-700 transition hover:text-brand-500 dark:text-slate-300 dark:hover:text-brand-400"
+        class="group inline-flex items-center gap-1.5 font-medium text-slate-700 transition duration-200 hover:text-brand-500 dark:text-slate-300 dark:hover:text-brand-400"
       >
-        <i class="fa-solid fa-arrow-up text-xs"></i>
+        <i
+          class="fa-solid fa-arrow-up text-xs transition-transform duration-200 group-hover:-translate-y-0.5"
+        ></i>
         <span>Top</span>
       </a>
     </div>

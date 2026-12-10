@@ -1,18 +1,24 @@
 <section id="skills" class="py-20">
   <div class="mx-auto max-w-6xl px-5">
-    <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white">
-      Tech Stack
-    </h2>
-    <div class="mt-3 h-1 w-14 rounded bg-brand-500"></div>
+    <div
+      data-reveal
+      class="translate-y-4 opacity-0 transition-all duration-700 ease-out"
+    >
+      <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white">
+        Tech Stack
+      </h2>
+      <div class="mt-3 h-1 w-14 rounded bg-brand-500"></div>
+    </div>
 
     <div class="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      <!-- Backend -->
+      <!-- Backend & Database -->
       <div
-        class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/40"
+        data-reveal
+        class="translate-y-4 rounded-2xl border border-slate-200 bg-white p-6 opacity-0 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40 dark:hover:border-brand-400/50"
       >
         <div class="flex items-center gap-3">
           <span
-            class="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-50 text-brand-500 dark:bg-brand-500/10 dark:text-brand-400"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-500 dark:bg-brand-500/10 dark:text-brand-400"
           >
             <i class="fa-solid fa-server text-sm"></i>
           </span>
@@ -46,15 +52,21 @@
 
         <ul class="mt-4 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-brand-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Role-based auth, policies &amp; middleware</span>
           </li>
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-brand-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Schema design, indexing &amp; query tuning</span>
           </li>
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-brand-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Service classes &amp; background jobs</span>
           </li>
         </ul>
@@ -62,11 +74,12 @@
 
       <!-- Web Frontend -->
       <div
-        class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/40"
+        data-reveal
+        class="translate-y-4 rounded-2xl border border-slate-200 bg-white p-6 opacity-0 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40 dark:hover:border-brand-400/50"
       >
         <div class="flex items-center gap-3">
           <span
-            class="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-50 text-emerald-600 dark:bg-emerald-500/10 dark:text-emerald-400"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-500 dark:bg-brand-500/10 dark:text-brand-400"
           >
             <i class="fa-solid fa-display text-sm"></i>
           </span>
@@ -77,38 +90,44 @@
 
         <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium">
           <span
-            class="rounded-md bg-emerald-50 px-2.5 py-1 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Vue 3</span
           >
           <span
-            class="rounded-md bg-emerald-50 px-2.5 py-1 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Inertia.js</span
           >
           <span
-            class="rounded-md bg-emerald-50 px-2.5 py-1 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >TypeScript</span
           >
           <span
-            class="rounded-md bg-emerald-50 px-2.5 py-1 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >JavaScript</span
           >
           <span
-            class="rounded-md bg-emerald-50 px-2.5 py-1 text-emerald-700 dark:bg-emerald-500/10 dark:text-emerald-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >TanStack Table</span
           >
         </div>
 
         <ul class="mt-4 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-emerald-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Composition API &amp; typed props</span>
           </li>
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-emerald-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Modular dashboard &amp; table views</span>
           </li>
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-emerald-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Live state syncing with backend events</span>
           </li>
         </ul>
@@ -116,11 +135,12 @@
 
       <!-- Mobile -->
       <div
-        class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/40"
+        data-reveal
+        class="translate-y-4 rounded-2xl border border-slate-200 bg-white p-6 opacity-0 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40 dark:hover:border-brand-400/50"
       >
         <div class="flex items-center gap-3">
           <span
-            class="flex h-9 w-9 items-center justify-center rounded-lg bg-cyan-50 text-cyan-600 dark:bg-cyan-500/10 dark:text-cyan-400"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-500 dark:bg-brand-500/10 dark:text-brand-400"
           >
             <i class="fa-solid fa-mobile-screen-button text-sm"></i>
           </span>
@@ -131,50 +151,57 @@
 
         <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium">
           <span
-            class="rounded-md bg-cyan-50 px-2.5 py-1 text-cyan-700 dark:bg-cyan-500/10 dark:text-cyan-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >React Native</span
           >
           <span
-            class="rounded-md bg-cyan-50 px-2.5 py-1 text-cyan-700 dark:bg-cyan-500/10 dark:text-cyan-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Expo SDK 55</span
           >
           <span
-            class="rounded-md bg-cyan-50 px-2.5 py-1 text-cyan-700 dark:bg-cyan-500/10 dark:text-cyan-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Expo Router</span
           >
           <span
-            class="rounded-md bg-cyan-50 px-2.5 py-1 text-cyan-700 dark:bg-cyan-500/10 dark:text-cyan-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Zustand</span
           >
           <span
-            class="rounded-md bg-cyan-50 px-2.5 py-1 text-cyan-700 dark:bg-cyan-500/10 dark:text-cyan-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >React Query</span
           >
         </div>
 
         <ul class="mt-4 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-cyan-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Camera, QR scanning &amp; image capture</span>
           </li>
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-cyan-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Biometrics, token auth &amp; secure storage</span>
           </li>
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-cyan-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Smooth transitions with Reanimated</span>
           </li>
         </ul>
       </div>
 
-      <!-- UI -->
+      <!-- UI & Styling -->
       <div
-        class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/40"
+        data-reveal
+        class="translate-y-4 rounded-2xl border border-slate-200 bg-white p-6 opacity-0 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40 dark:hover:border-brand-400/50"
       >
         <div class="flex items-center gap-3">
           <span
-            class="flex h-9 w-9 items-center justify-center rounded-lg bg-pink-50 text-pink-600 dark:bg-pink-500/10 dark:text-pink-400"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-500 dark:bg-brand-500/10 dark:text-brand-400"
           >
             <i class="fa-solid fa-swatchbook text-sm"></i>
           </span>
@@ -185,46 +212,51 @@
 
         <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium">
           <span
-            class="rounded-md bg-pink-50 px-2.5 py-1 text-pink-700 dark:bg-pink-500/10 dark:text-pink-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Tailwind CSS</span
           >
           <span
-            class="rounded-md bg-pink-50 px-2.5 py-1 text-pink-700 dark:bg-pink-500/10 dark:text-pink-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >NativeWind v4</span
           >
           <span
-            class="rounded-md bg-pink-50 px-2.5 py-1 text-pink-700 dark:bg-pink-500/10 dark:text-pink-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >shadcn/ui</span
           >
           <span
-            class="rounded-md bg-pink-50 px-2.5 py-1 text-pink-700 dark:bg-pink-500/10 dark:text-pink-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Reka UI</span
           >
           <span
-            class="rounded-md bg-pink-50 px-2.5 py-1 text-pink-700 dark:bg-pink-500/10 dark:text-pink-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Lucide</span
           >
         </div>
 
         <ul class="mt-4 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-pink-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Responsive layouts &amp; accessible primitives</span>
           </li>
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-pink-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Reusable component variants (CVA)</span>
           </li>
         </ul>
       </div>
 
-      <!-- Real-time -->
+      <!-- Real-Time -->
       <div
-        class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/40"
+        data-reveal
+        class="translate-y-4 rounded-2xl border border-slate-200 bg-white p-6 opacity-0 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40 dark:hover:border-brand-400/50"
       >
         <div class="flex items-center gap-3">
           <span
-            class="flex h-9 w-9 items-center justify-center rounded-lg bg-amber-50 text-amber-600 dark:bg-amber-500/10 dark:text-amber-400"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-500 dark:bg-brand-500/10 dark:text-brand-400"
           >
             <i class="fa-solid fa-bolt text-sm"></i>
           </span>
@@ -235,38 +267,43 @@
 
         <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium">
           <span
-            class="rounded-md bg-amber-50 px-2.5 py-1 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Laravel Echo</span
           >
           <span
-            class="rounded-md bg-amber-50 px-2.5 py-1 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Pusher</span
           >
           <span
-            class="rounded-md bg-amber-50 px-2.5 py-1 text-amber-700 dark:bg-amber-500/10 dark:text-amber-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >WebSockets</span
           >
         </div>
 
         <ul class="mt-4 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-amber-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Private &amp; presence channel broadcasting</span>
           </li>
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-amber-500"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Instant status &amp; order notifications</span>
           </li>
         </ul>
       </div>
 
-      <!-- Tools -->
+      <!-- Tools & Workflow -->
       <div
-        class="rounded-2xl border border-slate-200 bg-white p-6 dark:border-slate-800 dark:bg-slate-900/40"
+        data-reveal
+        class="translate-y-4 rounded-2xl border border-slate-200 bg-white p-6 opacity-0 transition-all duration-300 ease-out hover:-translate-y-1 hover:border-brand-500/50 hover:shadow-md dark:border-slate-800 dark:bg-slate-900/40 dark:hover:border-brand-400/50"
       >
         <div class="flex items-center gap-3">
           <span
-            class="flex h-9 w-9 items-center justify-center rounded-lg bg-slate-100 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+            class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-brand-50 text-brand-500 dark:bg-brand-500/10 dark:text-brand-400"
           >
             <i class="fa-solid fa-wrench text-sm"></i>
           </span>
@@ -277,38 +314,42 @@
 
         <div class="mt-4 flex flex-wrap gap-2 text-xs font-medium">
           <span
-            class="rounded-md bg-slate-100 px-2.5 py-1 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Git / GitHub</span
           >
           <span
-            class="rounded-md bg-slate-100 px-2.5 py-1 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Vite</span
           >
           <span
-            class="rounded-md bg-slate-100 px-2.5 py-1 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >ESLint</span
           >
           <span
-            class="rounded-md bg-slate-100 px-2.5 py-1 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >Prettier</span
           >
           <span
-            class="rounded-md bg-slate-100 px-2.5 py-1 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >EAS</span
           >
           <span
-            class="rounded-md bg-slate-100 px-2.5 py-1 text-slate-700 dark:bg-slate-800 dark:text-slate-300"
+            class="rounded-md bg-brand-50 px-2.5 py-1 text-brand-700 dark:bg-brand-500/10 dark:text-brand-100"
             >vue-tsc</span
           >
         </div>
 
         <ul class="mt-4 space-y-1.5 text-sm text-slate-600 dark:text-slate-400">
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-slate-600"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>EAS &amp; Android APK/AAB release builds</span>
           </li>
           <li class="flex items-start gap-2">
-            <i class="fa-solid fa-check mt-1 text-xs text-slate-600"></i>
+            <i
+              class="fa-solid fa-check mt-1 text-xs text-brand-500 dark:text-brand-400"
+            ></i>
             <span>Strict TypeScript &amp; linting checks</span>
           </li>
         </ul>
