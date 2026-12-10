@@ -1,0 +1,164 @@
+<section id="contact" class="py-20">
+  <div class="mx-auto max-w-3xl px-5 text-center">
+    <h2 class="text-3xl font-extrabold text-slate-900 dark:text-white">
+      Get in Touch
+    </h2>
+    <div class="mx-auto mt-3 h-1 w-14 rounded bg-brand-500"></div>
+    <p class="mt-5 text-slate-600 dark:text-slate-400">
+      Have a web or mobile project in mind, or want to discuss a build? Send a
+      message below and I'll reply to your email as soon as I can.
+    </p>
+
+    <!-- Contact Cards -->
+    <div class="mt-8 grid gap-4 text-left sm:grid-cols-2">
+      <a
+        href="mailto:joshuapayumo203@gmail.com"
+        class="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-brand-500 sm:col-span-2 dark:border-slate-800 dark:bg-slate-900/50"
+      >
+        <div
+          class="flex items-center gap-2 text-xs uppercase tracking-wide text-slate-600"
+        >
+          <i
+            class="fa-regular fa-envelope text-brand-500 dark:text-brand-400"
+          ></i>
+          <span>Email</span>
+        </div>
+        <p
+          class="mt-1.5 text-sm font-semibold text-slate-900 sm:text-base dark:text-white"
+        >
+          joshuapayumo203@gmail.com
+        </p>
+      </a>
+
+      <a
+        href="https://github.com/Jospay"
+        target="_blank"
+        rel="noopener"
+        class="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-brand-500 dark:border-slate-800 dark:bg-slate-900/50"
+      >
+        <div
+          class="flex items-center gap-2 text-xs uppercase tracking-wide text-slate-600"
+        >
+          <i class="fa-brands fa-github text-brand-500 dark:text-brand-400"></i>
+          <span>GitHub</span>
+        </div>
+        <p class="mt-1.5 text-sm font-semibold text-slate-900 dark:text-white">
+          @Jospay
+        </p>
+      </a>
+
+      <a
+        href="https://www.linkedin.com/in/joshua-payumo-a0b3203ab/"
+        target="_blank"
+        rel="noopener"
+        class="rounded-xl border border-slate-200 bg-white p-4 transition hover:border-brand-500 dark:border-slate-800 dark:bg-slate-900/50"
+      >
+        <div
+          class="flex items-center gap-2 text-xs uppercase tracking-wide text-slate-600"
+        >
+          <i
+            class="fa-brands fa-linkedin text-brand-500 dark:text-brand-400"
+          ></i>
+          <span>LinkedIn</span>
+        </div>
+        <p class="mt-1.5 text-sm font-semibold text-slate-900 dark:text-white">
+          /in/joshua-payumo
+        </p>
+      </a>
+    </div>
+    <!-- Success Confirmation Box (hidden until sent) -->
+    <div
+      id="contactSuccess"
+      class="mt-10 hidden rounded-2xl border border-emerald-200 bg-emerald-50/70 p-6 text-left dark:border-emerald-800/70 dark:bg-emerald-950/40"
+    >
+      <div class="flex items-start gap-3.5">
+        <span
+          class="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-emerald-500 dark:bg-emerald-900/60 dark:text-emerald-400"
+        >
+          <i class="fa-solid fa-check"></i>
+        </span>
+        <div class="flex-1">
+          <h3 class="text-base font-bold text-slate-900 dark:text-white">
+            Thank you! Your message has been sent.
+          </h3>
+          <p
+            class="mt-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300"
+          >
+            I've received your inquiry at
+            <span class="font-medium text-slate-900 dark:text-white"
+              >joshuapayumo203@gmail.com</span
+            >. Please wait for my reply to
+            <span
+              id="sentReplyEmail"
+              class="font-medium text-slate-900 dark:text-white"
+            ></span
+            >.
+          </p>
+          <button
+            id="sendAnotherBtn"
+            type="button"
+            class="mt-4 inline-flex items-center gap-1.5 text-xs font-semibold text-brand-500 hover:underline dark:text-brand-400"
+          >
+            <i class="fa-solid fa-rotate-left"></i>
+            <span>Send another message</span>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Error Alert (hidden unless network fails) -->
+    <div
+      id="contactError"
+      class="mt-6 hidden rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-left text-sm text-rose-700 dark:border-rose-800/70 dark:bg-rose-950/40 dark:text-rose-300"
+    >
+      <i class="fa-solid fa-circle-exclamation mr-1.5"></i>
+      <span id="contactErrorText"
+        >Something went wrong sending your message. Please try again or email
+        joshuapayumo203@gmail.com directly.</span
+      >
+    </div>
+
+    <h5
+      class="text-xl font-extrabold text-start mb-3 text-slate-900 mt-10 dark:text-white"
+    >
+      Message
+    </h5>
+    <!-- Contact Form -->
+    <form id="contactForm" class="space-y-4 text-left">
+      <div class="grid gap-4 sm:grid-cols-2">
+        <input
+          id="cName"
+          name="name"
+          type="text"
+          required
+          placeholder="Your name"
+          class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900/60 dark:text-white"
+        />
+        <input
+          id="cEmail"
+          name="email"
+          type="email"
+          required
+          placeholder="Your email"
+          class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900/60 dark:text-white"
+        />
+      </div>
+      <textarea
+        id="cMsg"
+        name="message"
+        rows="4"
+        required
+        placeholder="Tell me about your project..."
+        class="w-full rounded-lg border border-slate-300 bg-white px-4 py-3 text-sm text-slate-900 focus:border-brand-500 focus:outline-none dark:border-slate-700 dark:bg-slate-900/60 dark:text-white"
+      ></textarea>
+      <button
+        id="contactSubmitBtn"
+        type="submit"
+        class="inline-flex w-full items-center justify-center gap-2 rounded-lg bg-brand-500 px-6 py-3 font-semibold text-white transition hover:bg-brand-500 disabled:cursor-not-allowed disabled:opacity-60"
+      >
+        <i id="contactSubmitIcon" class="fa-regular fa-paper-plane text-sm"></i>
+        <span id="contactSubmitText">Send Message</span>
+      </button>
+    </form>
+  </div>
+</section>

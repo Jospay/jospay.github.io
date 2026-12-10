@@ -1,0 +1,70 @@
+<header
+  class="fixed inset-x-0 top-0 z-50 border-b border-slate-200/70 bg-white/80 backdrop-blur dark:border-slate-800 dark:bg-slate-950/80"
+>
+  <nav class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3">
+    <a
+      href="#home"
+      aria-label="Home"
+      class="flex items-center gap-2 focus:outline-none"
+    >
+      <img
+        src="/public/assets/logo.png"
+        alt="JP Logo"
+        class="h-8 w-auto object-contain sm:h-9"
+      />
+    </a>
+
+    <ul class="hidden items-center gap-7 text-sm font-medium md:flex">
+      <li><a href="#about" class="hover:text-brand-500">About</a></li>
+      <li><a href="#skills" class="hover:text-brand-500">Skills</a></li>
+      <li>
+        <a href="#services" class="hover:text-brand-500">What I Do</a>
+      </li>
+      <li><a href="#projects" class="hover:text-brand-500">Projects</a></li>
+      <li><a href="#approach" class="hover:text-brand-500">Approach</a></li>
+      <li><a href="#contact" class="hover:text-brand-500">Contact</a></li>
+    </ul>
+
+    <div class="flex items-center gap-2">
+      <button
+        id="themeToggle"
+        type="button"
+        aria-label="Toggle dark mode"
+        class="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+      >
+        <i id="themeIcon" class="fa-solid fa-moon text-sm"></i>
+      </button>
+
+      <a
+        href="#contact"
+        class="hidden rounded-lg bg-brand-500 px-4 py-2 text-sm font-semibold text-white hover:bg-brand-700 sm:inline-block"
+      >
+        Hire Me
+      </a>
+
+      <button
+        id="menuBtn"
+        type="button"
+        aria-label="Open menu"
+        class="flex h-9 w-9 items-center justify-center rounded-lg border border-slate-200 text-slate-700 hover:bg-slate-100 md:hidden dark:border-slate-700 dark:text-slate-200 dark:hover:bg-slate-800"
+      >
+        <i class="fa-solid fa-bars text-sm"></i>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div
+    id="mobileMenu"
+    class="hidden border-t border-slate-200 bg-white px-5 py-3 md:hidden dark:border-slate-800 dark:bg-slate-950"
+  >
+    <a href="#about" class="block py-2 hover:text-brand-500">About</a>
+    <a href="#skills" class="block py-2 hover:text-brand-500">Skills</a>
+    <a href="#services" class="block py-2 hover:text-brand-500">What I Do</a>
+    <a href="#projects" class="block py-2 hover:text-brand-500">Projects</a>
+    <a href="#approach" class="block py-2 hover:text-brand-500">Approach</a>
+    <a href="#contact" class="block py-2 font-semibold text-brand-500">
+      Hire Me
+    </a>
+  </div>
+</header>
